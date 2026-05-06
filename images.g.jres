@@ -1,0 +1,12 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAB3dxcREREREXd3FxERERERdxERGRESERF3EZGRESIREXcRGREZEhIRdxGRkRESIRF3EREZERIhEXcRFxEREiERd3cRERESIRF3EREZERIhEXcRkZEREiERdxEZERkSEhF3EZGRESIREXcRERkREhERd3cXERERERF3dxcREREREQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "myImage"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
